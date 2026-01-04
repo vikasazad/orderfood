@@ -172,6 +172,7 @@ export async function sendOrder(orderData: any, token: string, attendant: any) {
       timeOfTransaction: new Date().toISOString(),
       price: orderData?.orderAmount || 0,
       priceAfterDiscount: "",
+      subtotal: orderData?.subtotal,
       gst: {
         gstAmount: orderData?.gstAmount,
         gstPercentage: orderData?.gstPercentage,
@@ -349,6 +350,7 @@ export async function sendHotelOrder(
       timeOfTransaction: new Date().toISOString(),
       price: orderData.orderAmount || 0,
       priceAfterDiscount: "",
+      subtotal: orderData.subtotal,
       totalPrice: orderData.orderAmount || 0,
       gst: {
         gstAmount: orderData.gstAmount,
