@@ -259,7 +259,7 @@ export async function sendOrder(orderData: any, token: string, attendant: any) {
             aggregator: "",
             aggregatorLogo: "",
             noOfGuests: "2",
-            capicity: "4",
+            capicity: orderData?.capicity || "2",
             status: "occupied",
           },
           issuesReported: {},
