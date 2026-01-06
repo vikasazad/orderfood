@@ -353,7 +353,7 @@ export default function OrderCard() {
               discountAmount: discount || 0,
               discountType: coupon?.type,
               discountDiscount: coupon?.discount || 0,
-              capicity: user?.capacity || "2",
+              capacity: user?.capacity || "2",
             };
             console.log("orderData", orderData);
 
